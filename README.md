@@ -70,6 +70,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0387-first-unique-character-in-a-string) |
@@ -217,6 +218,7 @@
 | [0015-3sum](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -256,6 +258,7 @@
 | [0067-add-binary](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0387-first-unique-character-in-a-string) |
