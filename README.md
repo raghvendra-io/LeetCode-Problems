@@ -12,6 +12,7 @@
 | [0031-next-permutation](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -570,6 +571,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0994-rotting-oranges) |
@@ -590,6 +592,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/3360-stone-removal-game) |
