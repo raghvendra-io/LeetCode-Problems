@@ -99,6 +99,7 @@
 | [0012-integer-to-roman](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0202-happy-number) |
@@ -199,6 +200,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -568,6 +570,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
