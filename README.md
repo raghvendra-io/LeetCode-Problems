@@ -629,4 +629,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0785-is-graph-bipartite) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
