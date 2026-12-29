@@ -636,6 +636,7 @@
 | [0595-big-countries](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1148-article-views-i) |
+| [1193-monthly-transactions-i](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1193-monthly-transactions-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/raghvendra-io/LeetCode-Problems/tree/master/1683-invalid-tweets) |
